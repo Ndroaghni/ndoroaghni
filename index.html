@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Jamu Ndoro Aghni — Tautan Resmi</title>
+<meta name="description" content="Jamu Time! Sehat Gak Pake Ribet. Jamu Ndoro Aghni — tautan resmi pemesanan dan informasi produk.">
+
+<style>
+  :root{
+    --hijau-tua: #1d5631;
+    --hijau: #3f8a52;
+    --hijau-muda: #8fc79c;
+    --putih: #ffffff;
+    --abu-garis: #ecece8;
+    --teks: #20271f;
+    --teks-redup: #6b746a;
+  }
+
+  *{ box-sizing: border-box; margin:0; padding:0; }
+
+  @media (prefers-reduced-motion: no-preference){
+    .muncul{ animation: naik .7s cubic-bezier(.16,1,.3,1) both; }
+  }
+  @keyframes naik{
+    from{ opacity:0; transform: translateY(14px); }
+    to{ opacity:1; transform: translateY(0); }
+  }
+
+  body{
+    min-height:100vh;
+    background: var(--putih);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: var(--teks);
+    display:flex;
+    justify-content:center;
+    padding: 52px 20px 70px;
+  }
+
+  .kartu{
+    width:100%;
+    max-width: 420px;
+  }
+
+  /* Header / logo */
+  .header{
+    text-align:center;
+    margin-bottom: 30px;
+  }
+  .lambang{
+    width:92px; height:92px;
+    margin:0 auto 16px;
+    display:flex; align-items:center; justify-content:center;
+    border-radius: 50%;
+    overflow:hidden;
+    border: 1px solid var(--abu-garis);
+  }
+  .lambang img{
+    width:100%; height:100%;
+    object-fit: cover;
+  }
+
+  .nama-merek{
+    font-family: 'Brush Script MT', 'Segoe Script', cursive;
+    font-size: 30px;
+    color: var(--hijau-tua);
+    margin-bottom: 6px;
+    line-height:1.1;
+  }
+  .tagline{
+    font-size: 11.5px;
+    letter-spacing: 0.04em;
+    color: var(--teks-redup);
+  }
+
+  .pemisah{
+    width: 30px; height: 2px;
+    background: var(--hijau-muda);
+    margin: 20px auto 0;
+    border-radius: 2px;
+  }
+
+  /* Tombol-tombol tautan */
+  .daftar-tautan{
+    display:flex;
+    flex-direction:column;
+    gap: 13px;
+  }
+
+  .tautan{
+    position:relative;
+    display:flex;
+    align-items:center;
+    gap: 14px;
+    padding: 16px 18px;
+    background: var(--putih);
+    border: 1px solid var(--abu-garis);
+    border-radius: 14px;
+    text-decoration:none;
+    color: var(--teks);
+    transition: transform .25s cubic-bezier(.16,1,.3,1), border-color .25s ease, box-shadow .25s ease;
+  }
+  .tautan:hover{
+    transform: translateY(-2px);
+    border-color: var(--hijau-muda);
+    box-shadow: 0 10px 26px -16px rgba(29,86,49,0.35);
+  }
+  .tautan:active{ transform: translateY(0px) scale(0.99); }
+
+  .ikon-tautan{
+    flex: 0 0 auto;
+    width: 38px; height: 38px;
+    border-radius: 10px;
+    background: #f4f8f5;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .ikon-tautan svg{ width:18px; height:18px; stroke: var(--hijau-tua); }
+
+  .teks-tautan{ flex:1; }
+  .judul-tautan{
+    font-weight: 600;
+    font-size: 14.5px;
+    color: var(--teks);
+    margin-bottom: 2px;
+  }
+  .sub-tautan{
+    font-size: 12px;
+    color: var(--teks-redup);
+  }
+
+  .panah{
+    flex: 0 0 auto;
+    width: 16px; height:16px;
+    stroke: var(--teks-redup);
+    opacity: 0.6;
+    transition: transform .25s ease, opacity .25s ease;
+  }
+  .tautan:hover .panah{ transform: translateX(3px); opacity: 1; }
+
+  .tautan.utama{
+    background: var(--hijau-tua);
+    border-color: var(--hijau-tua);
+  }
+  .tautan.utama .judul-tautan{ color: var(--putih); }
+  .tautan.utama .sub-tautan{ color: rgba(255,255,255,0.72); }
+  .tautan.utama .ikon-tautan{ background: rgba(255,255,255,0.14); }
+  .tautan.utama .ikon-tautan svg{ stroke: var(--putih); }
+  .tautan.utama .panah{ stroke: var(--putih); }
+
+  /* Catatan tempat ganti data */
+  .placeholder-tanda{
+    display:inline-block;
+    margin-top:4px;
+    font-size: 10px;
+    letter-spacing: 0.03em;
+    color: #a36a14;
+    background: #fdf2de;
+    padding: 1px 7px;
+    border-radius: 5px;
+  }
+
+  /* Footer */
+  .footer{
+    margin-top: 36px;
+    text-align:center;
+    font-size: 11px;
+    color: var(--teks-redup);
+  }
+
+  a:focus-visible{
+    outline: 2px solid var(--hijau);
+    outline-offset: 3px;
+  }
+</style>
+</head>
+<body>
+
+<div class="kartu">
+
+  <div class="header muncul">
+    <div class="lambang">
+      <img src="assets/logo.jpg" alt="Logo Jamu Ndoro Aghni">
+    </div>
+    <div class="nama-merek">Jamu Ndoro Aghni</div>
+    <div class="tagline">Jamu Time! Sehat Gak Pake Ribet</div>
+    <div class="pemisah"></div>
+  </div>
+
+  <div class="daftar-tautan">
+
+    <!-- 1. Tentang Produk -->
+    <a class="tautan muncul" style="animation-delay:.05s" href="tentang.html">
+      <div class="ikon-tautan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 19.5V6a2 2 0 0 1 2-2h11.5a.5.5 0 0 1 .5.5V17"/>
+          <path d="M6 22a2 2 0 0 1-2-2v0a2 2 0 0 1 2-2h12.5a.5.5 0 0 1 .5.5V21"/>
+        </svg>
+      </div>
+      <div class="teks-tautan">
+        <div class="judul-tautan">Tentang Produk</div>
+        <div class="sub-tautan">Bahan, manfaat & cerita resep keluarga</div>
+      </div>
+      <svg class="panah" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+
+    <!-- 2. WhatsApp Order -->
+    <a class="tautan utama muncul" style="animation-delay:.11s" href="https://wa.me/6281224720011?text=Halo%20Jamu%20Ndoro%20Aghni%2C%20saya%20mau%20order" target="_blank" rel="noopener">
+      <div class="ikon-tautan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L4 20l1.1-4.4A8.5 8.5 0 1 1 21 11.5Z"/>
+        </svg>
+      </div>
+      <div class="teks-tautan">
+        <div class="judul-tautan">Pesan via WhatsApp</div>
+        <div class="sub-tautan">Order langsung, respon cepat</div>
+        <div class="placeholder-tanda">Tangerang</div>
+      </div>
+      <svg class="panah" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+    <a class="tautan utama muncul" style="animation-delay:.11s" href="https://wa.me/6281224720011?text=Halo%20Jamu%20Ndoro%20Aghni%2C%20saya%20mau%20order" target="_blank" rel="noopener">
+      <div class="ikon-tautan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L4 20l1.1-4.4A8.5 8.5 0 1 1 21 11.5Z"/>
+        </svg>
+      </div>
+      <div class="teks-tautan">
+        <div class="judul-tautan">Pesan via WhatsApp</div>
+        <div class="sub-tautan">Order langsung, respon cepat</div>
+        <div class="placeholder-tanda">Karawang</div>
+      </div>
+      <svg class="panah" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+
+    <!-- 3. TikTok -->
+    <a class="tautan muncul" style="animation-delay:.17s" href="https://www.tiktok.com/@Ndoro" target="_blank" rel="noopener">
+      <div class="ikon-tautan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M16 8.5c-1.7 0-3-1.3-3-3V3h-2.6v12.2a2.3 2.3 0 1 1-2-2.3"/>
+          <path d="M13 8.5a4.5 4.5 0 0 0 4.5 4.5"/>
+        </svg>
+      </div>
+      <div class="teks-tautan">
+        <div class="judul-tautan">Ikuti di TikTok</div>
+        <div class="sub-tautan">Konten & proses pembuatan jamu</div>
+        <div class="placeholder-tanda">Ndoro Aghni</div>
+      </div>
+      <svg class="panah" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+
+  </div>
+
+  <div class="footer muncul" style="animation-delay:.23s">
+    Jamu Tradisional Nusantara · Tangerang<br>
+    © 2026 Jamu Ndoro Aghni
+  </div>
+
+</div>
+
+</body>
+</html>

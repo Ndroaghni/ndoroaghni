@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Tentang Jamu Ndoro Aghni</title>
+<meta name="description" content="Wedang Imun — racikan kunyit, jahe, dan rempah Nusantara dari resep keluarga turun-temurun.">
+
+<style>
+  :root{
+    --hijau-tua: #1d5631;
+    --hijau: #3f8a52;
+    --hijau-muda: #8fc79c;
+    --putih: #ffffff;
+    --abu-garis: #ecece8;
+    --teks: #20271f;
+    --teks-redup: #6b746a;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+
+  @media (prefers-reduced-motion: no-preference){
+    .muncul{ animation: naik .7s cubic-bezier(.16,1,.3,1) both; }
+  }
+  @keyframes naik{
+    from{ opacity:0; transform: translateY(14px); }
+    to{ opacity:1; transform: translateY(0); }
+  }
+
+  body{
+    min-height:100vh;
+    background: var(--putih);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: var(--teks);
+    display:flex;
+    justify-content:center;
+    padding: 48px 20px 70px;
+  }
+
+  .kartu{ width:100%; max-width: 460px; }
+
+  .balik{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:0.03em;
+    color: var(--hijau);
+    text-decoration:none;
+    margin-bottom: 26px;
+  }
+  .balik svg{ width:14px; height:14px; }
+  .balik:hover{ text-decoration:underline; }
+
+  .header{
+    display:flex;
+    align-items:center;
+    gap: 14px;
+    margin-bottom: 30px;
+  }
+  .lambang-kecil{
+    width:52px; height:52px;
+    border-radius: 50%;
+    overflow:hidden;
+    border: 1px solid var(--abu-garis);
+    flex:0 0 auto;
+  }
+  .lambang-kecil img{ width:100%; height:100%; object-fit:cover; }
+
+  .judul{
+    font-family: 'Brush Script MT', 'Segoe Script', cursive;
+    font-size: 26px;
+    color: var(--hijau-tua);
+    line-height:1.1;
+  }
+  .subjudul{
+    font-size:11.5px;
+    letter-spacing:0.03em;
+    color: var(--teks-redup);
+    margin-top:2px;
+  }
+
+  .blok{
+    background: var(--putih);
+    border: 1px solid var(--abu-garis);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 14px;
+  }
+  .blok h2{
+    font-size: 15px;
+    color: var(--hijau-tua);
+    margin-bottom: 9px;
+  }
+  .blok p, .blok li{
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--teks-redup);
+  }
+  .blok ul{ padding-left: 18px; }
+  .blok li{ margin-bottom:4px; }
+
+  .pemisah{
+    width: 30px; height: 2px;
+    background: var(--hijau-muda);
+    margin: 26px 0 20px;
+    border-radius: 2px;
+  }
+
+  .cta{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding: 16px 20px;
+    background: var(--hijau-tua);
+    border-radius: 14px;
+    color: var(--putih);
+    text-decoration:none;
+    font-weight:600;
+    font-size:13.5px;
+    transition: transform .25s cubic-bezier(.16,1,.3,1);
+  }
+  .cta:hover{ transform: translateY(-2px); }
+
+  .footer{
+    margin-top: 32px;
+    text-align:center;
+    font-size:11px;
+    color: var(--teks-redup);
+  }
+
+  a:focus-visible{ outline: 2px solid var(--hijau); outline-offset:3px; }
+</style>
+</head>
+<body>
+<div class="kartu">
+
+  <a class="balik muncul" href="index.html">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+    KEMBALI
+  </a>
+
+  <div class="header muncul" style="animation-delay:.05s">
+    <div class="lambang-kecil">
+      <img src="assets/logo.jpg" alt="Logo Jamu Ndoro Aghni">
+    </div>
+    <div>
+      <div class="judul">Wedang Imun</div>
+      <div class="subjudul">Jamu Time! Sehat Gak Pake Ribet</div>
+    </div>
+  </div>
+
+  <div class="blok muncul" style="animation-delay:.1s">
+    <h2>Cerita di Balik Resep</h2>
+    <p>Jamu Ndoro Aghni Awalnya hanya diracik untuk konsumsi sendiri, diminum setiap pagi sebagai kebiasaan yang dijaga dari generasi ke generasi — kini kami bagikan ke lebih banyak orang.</p>
+  </div>
+
+  <div class="blok muncul" style="animation-delay:.15s">
+    <h2>Bahan Utama</h2>
+    <ul>
+      <li>Kunyit pilihan</li>
+      <li>Jahe segar</li>
+      <li>Rempah Nusantara (sereh, lengkuas, madu)</li>
+    </ul>
+  </div>
+
+  <div class="blok muncul" style="animation-delay:.2s">
+    <h2>Manfaat</h2>
+    <ul>
+      <li>Menjaga daya tahan tubuh</li>
+      <li>Menghangatkan & menenangkan badan</li>
+      <li>Membantu pencernaan lebih nyaman</li>
+      <li>Sumber energi alami</li>
+    </ul>
+  </div>
+
+  <div class="blok muncul" style="animation-delay:.25s">
+    <h2>Kenapa Berbeda</h2>
+    <ul>
+      <li>Murni, tanpa bahan pengawet</li>
+      <li>Diolah dengan cara tradisional</li>
+      <li>Rasa seger, bukan jamu pahit yang dipaksa diminum</li>
+    </ul>
+  </div>
+
+  <div class="pemisah muncul" style="animation-delay:.3s"></div>
+
+  <a class="cta muncul" style="animation-delay:.35s" href="https://wa.me/6281224720011?text=Halo%20Jamu%20Ndoro%20Aghni%2C%20saya%20mau%20order">
+    Pesan Sekarang via WhatsApp
+  </a>
+
+  <div class="footer muncul" style="animation-delay:.4s">
+    Jamu Tradisional Nusantara · Tangerang
+  </div>
+
+</div>
+</body>
+</html>
